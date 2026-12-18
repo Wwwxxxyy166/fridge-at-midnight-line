@@ -2,6 +2,8 @@
 
 One short, funny line about opening the fridge at midnight, written to entry.txt.
 
+It is not about hunger at all: the fridge light is a midnight wellness check, confirming the life choices are still in there, behind the pickles.
+
 Run: `python3 main.py`
 
 [![make.fun](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)

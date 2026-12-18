@@ -1,6 +1,7 @@
 import os
 
 # Not hunger — a wellness check, performed by fridge light.
+# The pickles have seen things and are keeping everyone's secrets.
 ENTRY = """I'm not hungry; I just open the fridge at midnight so its light can confirm my life choices are still in there, behind the pickles."""
 LIMIT = 280
 
