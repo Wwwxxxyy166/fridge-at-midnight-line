@@ -1,0 +1,9 @@
+# Fridge at Midnight Line
+
+One short, funny line about opening the fridge at midnight, written to entry.txt.
+
+Run: `python3 main.py`
+
+[![make.fun](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/Wwwxxxyy166/fridge-at-midnight-line/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/Wwwxxxyy166/fridge-at-midnight-line/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
